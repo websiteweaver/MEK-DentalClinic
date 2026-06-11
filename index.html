@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEK Dental Clinic | Dr. Mariana Karam Hadath</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-icons/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        /* Hardware Accelerated 3D Spatial Presentation Pipelines */
+        .perspective-1500 { perspective: 1500px; }
+        .preserve-3d { transform-style: preserve-3d; will-change: transform; }
+        
+        /* Premium Soft Glassmorphism Card Shimmers */
+        @keyframes glassGlow {
+            0%, 100% { border-color: rgba(236, 72, 153, 0.1); box-shadow: 0 0 30px rgba(236, 72, 153, 0.03); }
+            50% { border-color: rgba(99, 102, 241, 0.2); box-shadow: 0 0 45px rgba(99, 102, 241, 0.08); }
+        }
+        .glass-premium-card {
+            animation: glassGlow 6s infinite ease-in-out;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="bg-[#05070F] text-slate-200 antialiased selection:bg-indigo-500/20 selection:text-indigo-300 overflow-x-hidden">
+
+    <div class="absolute top-0 right-[-5%] w-[500px] h-[500px] bg-indigo-600/[0.04] blur-[150px] pointer-events-none rounded-full z-0"></div>
+    <div class="absolute top-[35%] left-[-10%] w-[600px] h-[600px] bg-pink-600/[0.03] blur-[160px] pointer-events-none rounded-full z-0"></div>
+
+    <div class="bg-[#020307] text-indigo-400 text-xs py-3 px-4 text-center font-bold tracking-[0.15em] uppercase border-b border-indigo-950/60 relative z-50">
+        ✨ Elite Smile Design — Located at Event 2020 Center, Bloc D, 1st Floor, Hadath
+    </div>
+
+    <header class="sticky top-0 z-50 bg-[#05070F]/80 backdrop-blur-md border-b border-slate-900/40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-10 bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 rounded-xl flex items-center justify-center text-white shadow-lg shadow-indigo-500/10">
+                    <i class="fa-solid fa-sparkles text-base"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-bold text-xl tracking-tight text-white leading-none">MEK DENTAL</span>
+                    <span class="text-[9px] text-indigo-400 font-bold tracking-[0.2em] mt-1 uppercase">Dr. Mariana Karam</span>
+                </div>
+            </div>
+            
+            <div>
+                <a id="nav-cta" href="#" target="_blank" class="bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-xl transition duration-300 shadow-lg shadow-indigo-500/10 border border-indigo-400/10">
+                    Direct Booking
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-28 grid lg:grid-cols-12 gap-16 items-center">
+        
+        <div class="lg:col-span-5 space-y-6">
+            <div class="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-bold tracking-wider uppercase px-3 py-1.5 rounded-full">
+                ✨ High-End Restoration Suite
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-bold text-white tracking-tight leading-[1.15]">
+                Boutique Smile Artistry <br>with <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">Clinical Excellence.</span>
+            </h1>
+            <p class="text-sm sm:text-base text-slate-400 leading-relaxed max-w-md">
+                Welcome to MEK Dental Clinic, the private practice of Dr. Mariana Karam. Situated inside the modern Event 2020 Center in Hadath, we balance highly calibrated cosmetic restorations with a completely comfortable patient journey.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                <a id="hero-whatsapp" href="#" target="_blank" class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-indigo-600 hover:via-purple-600 hover:to-pink-600 text-white font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-xl transition shadow-xl shadow-indigo-500/10 flex items-center justify-center gap-2 border border-indigo-400/10">
+                    <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i> Schedule Consultation
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7 perspective-1500 flex justify-center items-center w-full min-h-[450px]">
+            <div id="interactive3DFrame" class="preserve-3d w-full max-w-xl aspect-[4/3] glass-premium-card border border-slate-800/80 rounded-[2.5rem] p-4 shadow-[0_50px_100px_rgba(0,0,0,0.8)] relative transition-all duration-300 ease-out flex items-center justify-center overflow-visible group">
+                
+                <div style="transform: translateZ(-35px);" class="absolute inset-4 rounded-2xl bg-[#090C16] border border-slate-900 pointer-events-none flex items-center justify-center opacity-90"></div>
+
+                <div style="transform: translateZ(20px);" class="preserve-3d absolute inset-4 rounded-2xl overflow-hidden border border-slate-800 shadow-inner z-20">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200" alt="MEK Dental Clinic Advanced Treatment Room" class="w-full h-full object-cover opacity-80 group-hover:scale-[1.02] transition-transform duration-700 ease-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#05070F] via-transparent to-transparent"></div>
+                </div>
+
+                <div style="transform: translateZ(75px);" class="absolute bottom-8 right-8 bg-[#0C101F]/95 border border-indigo-500/20 p-4 rounded-2xl shadow-2xl hidden sm:flex items-center gap-3.5 max-w-[260px] backdrop-blur-md pointer-events-none z-30">
+                    <div class="h-10 w-10 bg-gradient-to-tr from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-white shadow-md shadow-indigo-500/20 animate-pulse">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-xs text-white tracking-wide">Event 2020 Center</h4>
+                        <p class="text-[9px] text-indigo-400 font-bold uppercase tracking-wider mt-0.5">Bloc D | Hadath Hub</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <section class="py-16 bg-[#03050C] border-y border-slate-900/60 relative z-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+            <div class="p-6 border border-slate-900 bg-[#05070F]/40 rounded-2xl space-y-2">
+                <span class="text-indigo-400 text-xs font-bold uppercase tracking-widest">Aesthetic Focus</span>
+                <h4 class="font-bold text-sm text-white uppercase tracking-wide">Cosmetic Transformation</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">High-fidelity digital smile redesign routines and premium veneer integrations tailored cleanly to your precise facial layout structures.</p>
+            </div>
+            <div class="p-6 border border-slate-900 bg-[#05070F]/40 rounded-2xl space-y-2">
+                <span class="text-indigo-400 text-xs font-bold uppercase tracking-widest">Active Care</span>
+                <h4 class="font-bold text-sm text-white uppercase tracking-wide">Advanced Diagnostics</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Thorough microscopic evaluations and tooth isolation treatments engineered seamlessly to manage care with total patient comfort.</p>
+            </div>
+            <div class="p-6 border border-slate-900 bg-[#05070F]/40 rounded-2xl space-y-2">
+                <span class="text-indigo-400 text-xs font-bold uppercase tracking-widest">Clinic Access</span>
+                <h4 class="font-bold text-sm text-white uppercase tracking-wide">Hadath Center Location</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Perfect structural branch positioning inside the Baabda district, operating with direct programmatic scheduling routes active.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#020307] text-slate-600 py-12 border-t border-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-center border-b border-slate-900/40 pb-8 text-center md:text-left">
+            <div>
+                <span class="font-bold text-sm tracking-widest text-white uppercase">MEK DENTAL CLINIC</span>
+                <p class="text-xs mt-1 text-slate-500">Event 2020 Center, Bloc D, 1st Floor, Hadath, Baabda, Lebanon</p>
+            </div>
+            <div class="text-xs md:text-right space-y-1">
+                <p class="text-slate-400 font-medium tracking-wide">High-Performance Mobile Stabilization Engine</p>
+                <p class="text-slate-600">Configured and Engineered Exclusively by WebsiteWeaver Studios</p>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-[10px] text-slate-700 tracking-widest uppercase">
+            &copy; 2026 MEK Dental Clinic. Private Mobile Layout Variant Framework. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // 1. WhatsApp Configuration Router Constants
+            const TARGET_CLINIC_PHONE = "96171349369"; // Extracted character-for-character from their live Google info stack!
+            const ENGAGEMENT_CONVERSION_MSG = "Hello Dr. Mariana Karam and MEK Dental Team, I am looking over your newly engineered high-speed mobile layout concept variant and would like to arrange an initial smile design evaluation checkup slot.";
+
+            function bindActiveWhatsAppRoute(elementId) {
+                const targetNode = document.getElementById(elementId);
+                if (targetNode) {
+                    targetNode.href = `https://wa.me/${TARGET_CLINIC_PHONE}?text=${encodeURIComponent(ENGAGEMENT_CONVERSION_MSG)}`;
+                }
+            }
+            bindActiveWhatsAppRoute("nav-cta");
+            bindActiveWhatsAppRoute("hero-whatsapp");
+
+            // 2. High-Performance 3D Mouse Parallax Matrix Layer Engine
+            const frame3DElement = document.getElementById("interactive3DFrame");
+
+            if (frame3DElement && window.matchMedia("(min-width: 1024px)").matches) {
+                document.addEventListener("mousemove", (e) => {
+                    const boundingDimensions = frame3DElement.getBoundingClientRect();
+                    
+                    const centerPointX = boundingDimensions.left + boundingDimensions.width / 2;
+                    const centerPointY = boundingDimensions.top + boundingDimensions.height / 2;
+                    
+                    const offsetX = e.clientX - centerPointX;
+                    const offsetY = e.clientY - centerPointY;
+
+                    const computedRotateX = -(offsetY / window.innerHeight) * 26; // Smooth spatial rotation angles
+                    const computedRotateY = (offsetX / window.innerWidth) * 26;
+
+                    frame3DElement.style.transform = `rotateX(${computedRotateX}deg) rotateY(${computedRotateY}deg)`;
+                });
+
+                document.addEventListener("mouseleave", () => {
+                    frame3DElement.style.transform = "rotateX(0deg) rotateY(0deg)";
+                });
+            }
+        });
+    </script>
+</body>
+</html>
